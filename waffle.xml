@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Your forks (things you will edit) -->
+  <remote name="me" fetch="https://github.com/Dipraj63/" revision="seventeen" />
+  <!-- YAAP org for everything you don't edit yet -->
+  <remote name="yv" fetch="https://github.com/yaap" revision="seventeen" />
+
+  <project path="device/oneplus/waffle" name="device_oneplus_waffle" remote="me" />
+  <project path="device/oneplus/sm8650-common" name="device_oneplus_sm8650-common" remote="me" />
+  <project path="kernel/oneplus/sm8650" name="kernel_oneplus_sm8650" remote="me" />
+  <project path="kernel/oneplus/sm8650-devicetrees" name="kernel_oneplus_sm8650-devicetrees" remote="me" />
+  <project path="kernel/oneplus/sm8650-modules" name="kernel_oneplus_sm8650-modules" remote="me" />
+
+  <!-- rest of YAAP's official yaap.dependencies chain -->
+  <project path="hardware/oplus" name="hardware_oplus" remote="yv" />
+  <project path="vendor/oneplus/waffle" name="proprietary_vendor_oneplus_waffle" remote="yv" />
+  <project path="vendor/oneplus/sm8650-common" name="proprietary_vendor_oneplus_sm8650-common" remote="yv" />
+  <project path="vendor/oneplus/sm8650-oss" name="vendor_oneplus_sm8650-oss" remote="yv" />
+  <project path="packages/apps/TouchGestures" name="packages_apps_TouchGestures" remote="yv" />
+  <!-- BypassCharge has no seventeen branch upstream (YAAP keeps it on sixteen) -->
+  <project path="packages/apps/BypassCharge" name="packages_apps_BypassCharge" remote="yv" revision="sixteen" />
+</manifest>
